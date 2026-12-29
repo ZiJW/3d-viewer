@@ -1,0 +1,46 @@
+[
+  {
+    "mode": "url",
+    "hide": "Hide \"R9\"",
+    "picked": {
+      "source_component_id": "old",
+      "pcb_component_id": "pcb1",
+      "refdes": "R9"
+    },
+    "hidden": [
+      "Unhide All",
+      "R9",
+      "J8"
+    ],
+    "errors": []
+  },
+  {
+    "mode": "bytes",
+    "hide": "Hide \"R9\"",
+    "picked": {
+      "source_component_id": "old",
+      "pcb_component_id": "pcb1",
+      "refdes": "R9"
+    },
+    "hidden": [
+      "Unhide All",
+      "R9",
+      "J8"
+    ],
+    "errors": []
+  },
+  {
+    "mode": "glb",
+    "hide": "Hide \"U1\"",
+    "picked": {
+      "source_component_id": "source1",
+      "pcb_component_id": "pcb1",
+      "refdes": "U1"
+    },
+    "hidden": [
+      "Unhide All",
+      "U1"
+    ],
+    "errors": []
+  }
+]

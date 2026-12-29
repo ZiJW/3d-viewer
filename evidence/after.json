@@ -1,0 +1,44 @@
+[
+  {
+    "mode": "url",
+    "hide": "Hide \"U1\"",
+    "picked": {
+      "source_component_id": "source1",
+      "pcb_component_id": "pcb1",
+      "refdes": "U1"
+    },
+    "hidden": [
+      "Unhide All",
+      "U1"
+    ],
+    "errors": []
+  },
+  {
+    "mode": "bytes",
+    "hide": "Hide \"U1\"",
+    "picked": {
+      "source_component_id": "source1",
+      "pcb_component_id": "pcb1",
+      "refdes": "U1"
+    },
+    "hidden": [
+      "Unhide All",
+      "U1"
+    ],
+    "errors": []
+  },
+  {
+    "mode": "glb",
+    "hide": "Hide \"U1\"",
+    "picked": {
+      "source_component_id": "source1",
+      "pcb_component_id": "pcb1",
+      "refdes": "U1"
+    },
+    "hidden": [
+      "Unhide All",
+      "U1"
+    ],
+    "errors": []
+  }
+]
